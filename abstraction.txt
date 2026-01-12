@@ -1,0 +1,29 @@
+
+abstraction practical //
+-----------------------
+
+abstract class Vehicle {
+  void start();   
+}
+
+class Car extends Vehicle {
+  @override
+  void start() {
+    print("Car starts with a key");
+  }
+}
+
+class Bike extends Vehicle {
+  @override
+  void start() {
+    print("Bike starts with a button");
+  }
+}
+
+void main() {
+  Vehicle v1 = Car();
+  Vehicle v2 = Bike();
+
+  v1.start();
+  v2.start();
+}
